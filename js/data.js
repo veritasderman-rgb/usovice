@@ -74,7 +74,7 @@ const DEFAULT_ARTICLES = [
         color: "#a18cd1",
         image: "img/icon--Člověče2026.jpg",
         summary: "Děti ve školní družině si to rozdaly v legendárním Člověče nezlob se — posílily sebeovládání, kamarádství i spolupráci.",
-        content: "Pro zpestření pobytu ve školní družině si to děti mezi sebou rozdaly v legendárním Člověče nezlob se! Nejen, že si to užily, ale také zároveň posílily své sebeovládání, kamarádství, spolupráci a jiné kladné vlastnosti.\n\n„Atmosféra houstla každou vyhozenou figurkou, ale správně hozená šestka vše zachránila" 😀",
+        content: "Pro zpestření pobytu ve školní družině si to děti mezi sebou rozdaly v legendárním Člověče nezlob se! Nejen, že si to užily, ale také zároveň posílily své sebeovládání, kamarádství, spolupráci a jiné kladné vlastnosti.\n\n„Atmosféra houstla každou vyhozenou figurkou, ale správně hozená šestka vše zachránila“ 😀",
         author: "Kločurková M.",
         hasGallery: true
     },
@@ -99,7 +99,7 @@ const DEFAULT_ARTICLES = [
         icon: "fas fa-language",
         color: "#38f9d7",
         summary: "Žáci 4. a 5. tříd soutěžili v angličtině — písemný test, ústní prezentace i čtení. Vítězové Sebastián Gemov a Marek Mihok postupují do okresního kola.",
-        content: "Ve čtvrtek na naší škole proběhla soutěž v anglickém jazyce s názvem „AJ nás baví", které se zúčastnili žáci čtvrtých a pátých tříd.\n\nSoutěžící nejprve absolvovali písemný test, ve kterém prokázali své znalosti slovní zásoby, gramatiky i porozumění textu. Poté následovala ústní část. Každý žák se představil v anglickém jazyce, následně si vylosoval téma, o kterém samostatně hovořil. Další částí bylo čtení anglického textu s otázkami, které ověřily porozumění.\n\nVšichni soutěžící podali velmi pěkné výkony a bylo vidět, že se na soutěž pečlivě připravovali. Proto si za svou snahu odnesli diplom a malou odměnu. Ti nejlepší žáci, Sebastián Gemov ze 4.B a Marek Mihok z 5.A, kteří se umístili na 1. místě, postupují do okresního kola v Chebu.\n\nDěkujeme všem soutěžícím. Postupujícím budeme držet palce v okresním kole a přejeme jim hodně úspěchů.",
+        content: "Ve čtvrtek na naší škole proběhla soutěž v anglickém jazyce s názvem „AJ nás baví“, které se zúčastnili žáci čtvrtých a pátých tříd.\n\nSoutěžící nejprve absolvovali písemný test, ve kterém prokázali své znalosti slovní zásoby, gramatiky i porozumění textu. Poté následovala ústní část. Každý žák se představil v anglickém jazyce, následně si vylosoval téma, o kterém samostatně hovořil. Další částí bylo čtení anglického textu s otázkami, které ověřily porozumění.\n\nVšichni soutěžící podali velmi pěkné výkony a bylo vidět, že se na soutěž pečlivě připravovali. Proto si za svou snahu odnesli diplom a malou odměnu. Ti nejlepší žáci, Sebastián Gemov ze 4.B a Marek Mihok z 5.A, kteří se umístili na 1. místě, postupují do okresního kola v Chebu.\n\nDěkujeme všem soutěžícím. Postupujícím budeme držet palce v okresním kole a přejeme jim hodně úspěchů.",
         author: "Zdeňka Matějková, Nikola Salvová"
     },
     {
@@ -121,8 +121,8 @@ const DEFAULT_ARTICLES = [
         category: "akce",
         icon: "fas fa-rocket",
         color: "#fee140",
-        summary: "Páťáci navštívili plzeňské science centrum a planetárium s programem „Země, Mars a 6 statečných" o cestování sluneční soustavou.",
-        content: "Žáci pátých tříd se vydali na exkurzi do science centra Techmania v Plzni. Cestu absolvovali vlakem SuperCity Pendolino, pro mnohé to byl první zážitek s tímto typem vlaku. Odjezd byl v 6:55 z hlavního nádraží.\n\nSoučástí návštěvy byl program v planetáriu nazvaný „Země, Mars a 6 statečných", který interaktivně představil cestování naší sluneční soustavou. Průvodce Jakub zaujal děti poutavým a srozumitelným vyprávěním.\n\nTechmania se nachází v historickém areálu Škodovky a nabízí stovky interaktivních exponátů, které dětem přibližují fyziku, chemii a techniku hravou formou.",
+        summary: "Páťáci navštívili plzeňské science centrum a planetárium s programem „Země, Mars a 6 statečných“ o cestování sluneční soustavou.",
+        content: "Žáci pátých tříd se vydali na exkurzi do science centra Techmania v Plzni. Cestu absolvovali vlakem SuperCity Pendolino, pro mnohé to byl první zážitek s tímto typem vlaku. Odjezd byl v 6:55 z hlavního nádraží.\n\nSoučástí návštěvy byl program v planetáriu nazvaný „Země, Mars a 6 statečných“, který interaktivně představil cestování naší sluneční soustavou. Průvodce Jakub zaujal děti poutavým a srozumitelným vyprávěním.\n\nTechmania se nachází v historickém areálu Škodovky a nabízí stovky interaktivních exponátů, které dětem přibližují fyziku, chemii a techniku hravou formou.",
         image: "img/skola-slide.jpg",
         hasGallery: true
     },
@@ -191,7 +191,7 @@ const DEFAULT_ARTICLES = [
         icon: "fas fa-door-open",
         color: "#10b981",
         summary: "Během prvního týdne v únoru navštívilo naši školu pět mateřských škol — předškoláci si vyzkoušeli aktivity s prvňáky a vyrobili srdíčka.",
-        content: "V prvním únorovém týdnu proběhly na naší škole Dny otevřených dveří. Navštívilo nás pět mateřských škol z okolí.\n\nPředškoláci si prohlédli učebny, zúčastnili se aktivit společně s prvňáky a navštívili workshopy zaměřené na hudbu, tanec, pohyb a tvoření. Děti vyrobily srdíčka pro projekt „Srdce s láskou darované".\n\nPrvňáčci předvedli, co se za pět měsíců ve škole naučili, a budoucí žáci si tak mohli udělat představu o tom, co je ve škole čeká.\n\nAkce pomáhá předškolákům překonat strach z nového prostředí a usnadňuje přechod do základní školy."
+        content: "V prvním únorovém týdnu proběhly na naší škole Dny otevřených dveří. Navštívilo nás pět mateřských škol z okolí.\n\nPředškoláci si prohlédli učebny, zúčastnili se aktivit společně s prvňáky a navštívili workshopy zaměřené na hudbu, tanec, pohyb a tvoření. Děti vyrobily srdíčka pro projekt „Srdce s láskou darované“.\n\nPrvňáčci předvedli, co se za pět měsíců ve škole naučili, a budoucí žáci si tak mohli udělat představu o tom, co je ve škole čeká.\n\nAkce pomáhá předškolákům překonat strach z nového prostředí a usnadňuje přechod do základní školy."
     },
     {
         id: 17,
@@ -201,7 +201,7 @@ const DEFAULT_ARTICLES = [
         icon: "fas fa-mask",
         color: "#8b5cf6",
         summary: "Karneval ve školní družině s panem Pohodou a netradiční pohádkou o kozách a recyklaci — tanec, tombola a sladké odměny.",
-        content: "V neděli 9. února proběhl v naší školní družině tradiční karneval. Hlavní postavou byl „pan Pohoda", který dětem představil netradiční pohádku o kozách a recyklaci.\n\nProgram zahrnoval tanec, tombolu a spoustu zábavy. Všechny děti obdržely sladkou odměnu a užily si bezstarostné odpoledne plné smíchu.\n\nM. Mašlonková",
+        content: "V neděli 9. února proběhl v naší školní družině tradiční karneval. Hlavní postavou byl „pan Pohoda“, který dětem představil netradiční pohádku o kozách a recyklaci.\n\nProgram zahrnoval tanec, tombolu a spoustu zábavy. Všechny děti obdržely sladkou odměnu a užily si bezstarostné odpoledne plné smíchu.\n\nM. Mašlonková",
         author: "M. Mašlonková"
     },
     {
@@ -313,7 +313,7 @@ const DEFAULT_ARTICLES = [
         icon: "fas fa-palette",
         color: "#f472b6",
         summary: "Soutěž pro děti z 1. tříd a přípravné třídy — ilustrace pohádek. Šestnáct dětí obsadilo první tři místa.",
-        content: "Ve školní družině proběhla výtvarná soutěž pro děti z prvních tříd a přípravné třídy s názvem „Jen krok k barevné pohádce".\n\nDěti malovaly ilustrace ke svým oblíbeným pohádkám. Z šestnácti soutěžících všichni obsadili první tři místa a odnesli si pěkné ceny a sladkosti.\n\nM. Mašlonková",
+        content: "Ve školní družině proběhla výtvarná soutěž pro děti z prvních tříd a přípravné třídy s názvem „Jen krok k barevné pohádce“.\n\nDěti malovaly ilustrace ke svým oblíbeným pohádkám. Z šestnácti soutěžících všichni obsadili první tři místa a odnesli si pěkné ceny a sladkosti.\n\nM. Mašlonková",
         author: "M. Mašlonková"
     },
     {
@@ -334,8 +334,8 @@ const DEFAULT_ARTICLES = [
         category: "soutez",
         icon: "fas fa-tree",
         color: "#059669",
-        summary: "Školní kolo 60. ročníku Biologické olympiády s tématem „Tajemný život lesů" — les jako složitý biom měnící se miliony let.",
-        content: "Na naší škole proběhlo školní kolo 60. ročníku Biologické olympiády s tématem „Tajemný život lesů".\n\nLes je velmi složitý biom, který se mění s klimatem planety. Během milionů let se typy lesů posunuly a změnily v závislosti na podmínkách prostředí.\n\nŽáci si ověřili své znalosti z botaniky, zoologie i ekologie lesa. Nejúspěšnější postupují do okresního kola."
+        summary: "Školní kolo 60. ročníku Biologické olympiády s tématem „Tajemný život lesů“ — les jako složitý biom měnící se miliony let.",
+        content: "Na naší škole proběhlo školní kolo 60. ročníku Biologické olympiády s tématem „Tajemný život lesů“.\n\nLes je velmi složitý biom, který se mění s klimatem planety. Během milionů let se typy lesů posunuly a změnily v závislosti na podmínkách prostředí.\n\nŽáci si ověřili své znalosti z botaniky, zoologie i ekologie lesa. Nejúspěšnější postupují do okresního kola."
     }
 ];
 
