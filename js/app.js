@@ -265,9 +265,14 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // --- Load CMS Section Content ---
+    // Statické HTML má přednost; přepisujeme jen sekce uložené v administraci.
+    function getSavedSection(key) {
+        return localStorage.getItem('zs_section_' + key) ? getSectionContent(key) : null;
+    }
+
     function loadSectionContent() {
         // Hero
-        const hero = getSectionContent('hero');
+        const hero = getSavedSection('hero');
         if (hero) {
             const heroTitle = document.querySelector('.hero-title');
             const heroSubtitle = document.querySelector('.hero-subtitle');
@@ -290,7 +295,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Leadership
-        const leadership = getSectionContent('leadership');
+        const leadership = getSavedSection('leadership');
         const leaderGrid = document.querySelector('.leadership-grid');
         if (leadership && leaderGrid) {
             leaderGrid.innerHTML = leadership.map(p => `
@@ -303,7 +308,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Enrollment banner
-        const enrollment = getSectionContent('enrollment');
+        const enrollment = getSavedSection('enrollment');
         if (enrollment) {
             const bannerText = document.querySelector('#enrollment .banner-text');
             const bannerBtn = document.querySelector('#enrollment .btn');
@@ -317,7 +322,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Projects
-        const projects = getSectionContent('projects');
+        const projects = getSavedSection('projects');
         const projGrid = document.querySelector('.projects-grid');
         if (projects && projGrid) {
             projGrid.innerHTML = projects.map(p => `
@@ -329,7 +334,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Plans
-        const plans = getSectionContent('plans');
+        const plans = getSavedSection('plans');
         const plansGrid = document.querySelector('.plans-grid');
         if (plans && plansGrid) {
             plansGrid.innerHTML = plans.map(p => `
@@ -342,7 +347,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Poradenství
-        const poradenstvi = getSectionContent('poradenstvi');
+        const poradenstvi = getSavedSection('poradenstvi');
         const poradGrid = document.querySelector('.poradenstvi-grid');
         if (poradenstvi && poradGrid) {
             const cards = poradGrid.querySelectorAll('.poradenstvi-card');
@@ -351,7 +356,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Orgány
-        const organy = getSectionContent('organy');
+        const organy = getSavedSection('organy');
         const orgGrid = document.querySelector('.organy-grid');
         if (organy && orgGrid) {
             const cards = orgGrid.querySelectorAll('.organy-card');
@@ -368,7 +373,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Kontakt Extra
-        const kontaktExtra = getSectionContent('kontaktExtra');
+        const kontaktExtra = getSavedSection('kontaktExtra');
         const kontGrid = document.querySelector('.kontakt-tabs-grid');
         if (kontaktExtra && kontGrid) {
             kontGrid.innerHTML = kontaktExtra.map(c => `
@@ -379,7 +384,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Ukraine
-        const ukraine = getSectionContent('ukraine');
+        const ukraine = getSavedSection('ukraine');
         const uaGrid = document.querySelector('.ukraine-grid');
         const uaHeader = document.querySelector('.ukraine-header');
         if (ukraine && uaGrid) {
@@ -395,7 +400,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         // Footer
-        const footer = getSectionContent('footer');
+        const footer = getSavedSection('footer');
         if (footer) {
             const footerDesc = document.querySelector('.footer-col p:first-of-type');
             const footerLinks = document.querySelector('.footer-col:nth-child(2) ul');
